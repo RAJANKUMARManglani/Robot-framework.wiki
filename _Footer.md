@@ -54,13 +54,25 @@ import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
  
 public class test_brokenimages
+
+
 {
-    /*  protected static ChromeDriver driver; */
-    WebDriver driver = null;
+  
+
+  /*  protected static ChromeDriver driver; */
+   
+ WebDriver driver = null;
+
     String URL = "https://the-internet.herokuapp.com/broken_images";
+
     public static String status = "passed";
+
+
     String username = "user-name";
+
+
     String access_key = "access-key";
+
  
     @BeforeClass
     public void testSetUp() throws MalformedURLException {
